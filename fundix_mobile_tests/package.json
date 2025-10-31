@@ -1,0 +1,27 @@
+{
+  "name": "fundix-mobile-tests",
+  "version": "1.0.0",
+  "description": "Automated mobile tests for Fundix app using Appium + WebDriverIO (JS) with Page Object Model.",
+  "main": "wdio.conf.js",
+  "type": "module",
+  "directories": {
+    "test": "./test"
+  },
+  "scripts": {
+    "test": "wdio run wdio.conf.js",
+    "appium": "appium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@wdio/appium-service": "^9.20.0",
+    "appium": "^3.1.0"
+  },
+  "devDependencies": {
+    "@wdio/local-runner": "^9.20.0",
+    "@wdio/mocha-framework": "^9.20.0",
+    "@wdio/spec-reporter": "^9.20.0",
+    "appium-uiautomator2-driver": "^6.1.0"
+  }
+}
